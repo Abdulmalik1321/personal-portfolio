@@ -19,11 +19,26 @@ export const en: Content = {
   contact: "Get in touch",
   top: "Back to top",
   selected: "Selected projects",
-  details: "View project",
+  details: "Project details",
   close: "Close",
   diagram: "How it works",
   layers: ["Users", "Application", "Data & services"],
-  demo: "Open ElectroNex demo",
+  visit: "Visit website",
+  mentionsTitle: "Also worth mentioning",
+  mentions: {
+    "Huda-Al-Quran": {
+      name: "Huda Al Quran",
+      description: "A React Native Quran reader with surah search and a bookmark to pick up where you left off.",
+    },
+    "ERP-Frontend": {
+      name: "ERP dashboard",
+      description: "A React and TypeScript prototype for comparing income and expenses and reviewing invoices.",
+    },
+    "c-sharp-inventory_management": {
+      name: "Inventory manager",
+      description: "A C# console app that checks storage capacity and groups stock by arrival date.",
+    },
+  },
   projects: {
     shihab: {
       status: "Client pilot",

@@ -23,7 +23,22 @@ export const ar: Content = {
   close: "إغلاق",
   diagram: "بنية التطبيق",
   layers: ["المستخدمون", "التطبيق", "البيانات والخدمات"],
-  demo: "تجربة ElectroNex",
+  visit: "زيارة الموقع",
+  mentionsTitle: "مشاريع أخرى تستحق الذكر",
+  mentions: {
+    "Huda-Al-Quran": {
+      name: "هدى القرآن",
+      description: "تطبيق لقراءة القرآن بنيته باستخدام React Native، يتيح البحث عن السور وحفظ موضع القراءة للعودة إليه لاحقًا.",
+    },
+    "ERP-Frontend": {
+      name: "لوحة متابعة مالية",
+      description: "نموذج أولي لواجهة نظام ERP طوّرته باستخدام React وTypeScript لمقارنة الإيرادات والمصروفات ومراجعة الفواتير.",
+    },
+    "c-sharp-inventory_management": {
+      name: "إدارة المخزون",
+      description: "برنامج بلغة ‎C#‎ يعمل من سطر الأوامر، يتحقق من سعة المخزن ويصنّف الأصناف حسب تاريخ وصولها.",
+    },
+  },
   projects: {
     shihab: {
       status: "تشغيل تجريبي مع عميل",
