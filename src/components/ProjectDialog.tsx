@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, X } from "lucide-react";
+import { ChevronRight, X } from "lucide-react";
 import { useRef } from "react";
 
 type Props = { id: string; name: string; status: string; label: string; close: string; children: React.ReactNode };
@@ -14,7 +14,7 @@ export function ProjectDialog({ id, name, status, label, close, children }: Prop
           dialog.current?.showModal();
           dialog.current?.scrollTo(0, 0);
         }}>
-        {label}<ArrowUpRight size={18} aria-hidden />
+        {label}<ChevronRight size={18} aria-hidden />
       </button>
       <dialog ref={dialog} aria-labelledby={`dialog-${id}`}
         onClick={event => {
