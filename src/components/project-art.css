@@ -1,0 +1,80 @@
+.art {
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 2 / 1;
+  border-radius: 18px;
+  overflow: hidden;
+  color: var(--mark);
+  background: radial-gradient(ellipse at bottom left, #ffffff4d, transparent 70%), var(--field);
+}
+.shihab { --field: #ffdfc9; --mark: #b13c1f; }
+.postwave { --field: #e2dcff; --mark: #5732b6; }
+.moeen { --field: #c8eddf; --mark: #136352; }
+.electronex { --field: #d3e7fb; --mark: #2659a0; }
+
+.art::before, .art::after {
+  content: "";
+  position: absolute;
+  width: 125%;
+  height: 95%;
+  top: 38%;
+  inset-inline-start: -18%;
+  border-radius: 50%;
+  transform: rotate(-16deg);
+  border: 1px solid #fff9;
+  box-shadow: 0 -1.6cqw 0 -1px var(--field), 0 -1.6cqw #fff9, 0 -3.2cqw 0 -1px var(--field), 0 -3.2cqw #fff9;
+}
+.art::after { top: 68%; transform: rotate(8deg); }
+.wordmark, .preview, .float, .conversation { position: absolute; z-index: 1; }
+.wordmark, .preview-bar, .art strong {
+  display: flex;
+  align-items: center;
+  gap: 1.25cqw;
+}
+.wordmark {
+  top: 12%;
+  left: 6%;
+  font-size: 4.6cqw;
+  letter-spacing: -.05em;
+  font-weight: 800;
+}
+.art svg { display: inline; width: 1.25em; height: 1.25em; stroke-width: 2.3; }
+.preview, .float, .conversation div {
+  background: #fff;
+  border-radius: 2.4cqw;
+  padding: 2.6cqw;
+  color: #252533;
+  box-shadow: 0 1cqw 2cqw #1815360c, 0 3cqw 6cqw #18153620;
+}
+.preview {
+  width: 43%;
+  top: 11%;
+  right: 8%;
+  font-size: 2.3cqw;
+  transform: rotate(7deg);
+  border-radius: 3.6cqw;
+  transition: transform .35s ease;
+}
+.project:has(.view:hover) .preview { transform: translateY(-1.5cqw) rotate(4deg); }
+.preview-bar { font-weight: 700; }
+.preview-bar svg, .art .float strong { color: var(--mark); }
+.preview img { width: 100%; border-radius: 1.5cqw; margin-block: 2cqw; }
+.float {
+  inset: auto auto 13% 10%;
+  width: 42%;
+  font-size: 2.25cqw;
+  line-height: 1.4;
+  transform: rotate(-4deg);
+}
+.float strong { margin-bottom: 1.2cqw; font-size: 2.55cqw; }
+.postwave .preview { right: 7%; transform: rotate(6deg); }
+.postwave .float { width: 43%; left: 11%; bottom: 17%; }
+.week { display: flex; justify-content: space-between; }
+.week span { padding: 1.1cqw; }
+.week span:nth-child(3) { background: var(--mark); color: white; border-radius: 1cqw; }
+.conversation { inset: 32% 10% auto; font-size: 3cqw; }
+.conversation div { width: fit-content; margin-bottom: 2.5cqw; border-end-start-radius: 0; }
+.conversation div + div { margin-inline-start: auto; background: #effedf; border-radius: 2.4cqw 2.4cqw 2.4cqw 0; border-end-end-radius: 0; border-end-start-radius: 2.4cqw; }
+.conversation svg { color: #2380b2; margin-inline-start: 2cqw; }
+.electronex .float { width: 30%; left: 16%; }
+.electronex .float svg { color: #ffb12a; width: 4.6cqw; height: 4.6cqw; }
