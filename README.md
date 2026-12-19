@@ -1,35 +1,18 @@
-# Abdulmalik Almasud: Portfolio
+# Abdulmalik Almasud
 
-Source for [abdulmalik.al-masud.com](https://abdulmalik.al-masud.com): a bilingual (English / Arabic) single-page portfolio for Finance & AI Transformation, SAP S/4HANA FI/CO, full-stack development and applied AI.
+Personal portfolio for **AI Solutions & Transformation | Software Engineering**, built with Next.js App Router, React and TypeScript.
 
-The design is a light "bilingual annual report": a career-by-segment chart, key figures with numbered source notes, product system diagrams with built / not-live-yet schedules, an experience ledger, credentials and contact. See `DESIGN.md` for the design system and `PRODUCT.md` for audience, positioning and content guardrails.
+- [English](https://abdulmalik.al-masud.com/) and [Arabic](https://abdulmalik.al-masud.com/ar) are separate static pages with localized metadata, share images and structured data.
+- `src/content/en.ts` and `ar.ts` hold the copy. `structure.ts` holds shared project names, technologies, ordering and contact destinations.
+- `public/Abdulmalik_Almasud_CV.pdf` is the public download. Replace it with the exact approved PDF, keeping the URL stable.
+- See [PRODUCT.md](PRODUCT.md) for factual guardrails and [DESIGN.md](DESIGN.md) for presentation and asset sources.
 
-## Stack
-
-- Next.js 14 (App Router, static output), React 18, TypeScript
-- Tailwind CSS 3 with logical properties for RTL
-- Archivo and Readex Pro via `next/font`
-- CSS animations only (no animation library); `lucide-react` icons
-
-## Editing content
-
-All copy lives in `src/content/`:
-
-- `en.ts` and `ar.ts`: every visible string, one file per language, typed by `types.ts`.
-- `structure.ts`: language-independent data such as section order, chart positions, note targets, product status and contact links.
-
-Every claim should trace to the resume or to the product repositories. Follow the guardrails in `PRODUCT.md` before adding figures or product features.
-
-## Local development
-
-```bash
-npm install
+```sh
+npm ci
 npm run dev      # http://localhost:3000
-npm run build    # production build
 npm run lint
+npm run build
+npm start        # serve the production build
 ```
 
-## Assets
-
-- `public/Abdulmalik_Almasud_CV.pdf`: the downloadable CV linked from the masthead, cover and contact section.
-- `app/opengraph-image.tsx`: the generated share image. `app/icon.svg`: the brand mark.
+Before publishing, check both pages on desktop and mobile, including keyboard navigation, RTL text with English product names, project dialogs and Escape, additional qualifications, language preference, download contents and contact links. Check the page source for the correct canonical, language alternatives, JSON-LD and social preview URLs.
