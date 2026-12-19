@@ -1,4 +1,4 @@
-import type { sections, projects, jobs, mentionedRepos } from "./structure";
+import type { sections, projects, jobs } from "./structure";
 
 export type Lang = "en" | "ar";
 export type Section = (typeof sections)[number];
@@ -30,8 +30,6 @@ export type Content = {
   diagram: string;
   layers: [string, string, string];
   visit: string;
-  mentionsTitle: string;
-  mentions: Record<(typeof mentionedRepos)[number], { name: string; description: string }>;
   projects: Record<ProjectId, Project>;
   jobs: Record<(typeof jobs)[number], { org: string; role: string; period: string; work: string[] }>;
   skills: { title: string; body: string }[];

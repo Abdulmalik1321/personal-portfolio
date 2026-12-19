@@ -3,7 +3,7 @@ import {
   ArrowUp, ArrowUpRight, Award, BookOpen, BrainCircuit, BriefcaseBusiness,
   ChevronDown, CodeXml, Download, Github, Linkedin, MapPin,
 } from "lucide-react";
-import { contactLinks as links, content, jobs, mentionedRepos, projects, type Lang } from "@/content";
+import { contactLinks as links, content, jobs, projects, type Lang } from "@/content";
 import { Masthead } from "./Masthead";
 import { Project } from "./Project";
 
@@ -36,23 +36,6 @@ export function Portfolio({ lang }: { lang: Lang }) {
           <h2 id="projects-title">{t.selected}</h2>
           <div className="projects">
             {projects.map(id => <Project key={id} id={id} lang={lang} />)}
-          </div>
-          <div className="mentions">
-            <h3>{t.mentionsTitle}</h3>
-            <ul>
-              {mentionedRepos.map(repo => {
-                const mention = t.mentions[repo];
-                return (
-                  <li key={repo}>
-                    <a href={`${links.github}/${repo}`} target="_blank" rel="noopener noreferrer"
-                      aria-label={`${mention.name} – GitHub`}>
-                      {mention.name}<ArrowUpRight size={16} aria-hidden />
-                    </a>
-                    <span>{mention.description}</span>
-                  </li>
-                );
-              })}
-            </ul>
           </div>
         </section>
 

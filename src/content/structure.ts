@@ -9,8 +9,6 @@ export const projectInfo = {
   electronex: { name: "ElectroNex", url: "https://electronex.vercel.app/", stack: ["ASP.NET Core", "React", "PostgreSQL"] },
 };
 
-export const mentionedRepos = ["Huda-Al-Quran", "ERP-Frontend", "c-sharp-inventory_management"] as const;
-
 export const contactLinks = {
   site: "https://abdulmalik.al-masud.com",
   email: "abdulmalik@al-masud.com",
