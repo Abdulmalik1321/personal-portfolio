@@ -3,8 +3,8 @@ import type { Content } from "./types";
 export const en: Content = {
   name: "Abdulmalik Almasud",
   headline: "AI Solutions & Transformation | Software Engineering",
-  description: "Riyadh-based software developer Abdulmalik Almasud evaluates AI use cases, builds AI applications and manages their implementation.",
-  intro: "I’m a software developer. I work with teams to understand how they get things done, find where AI can help, and choose the right tools. I design and build the software myself and see it through to rollout.",
+  description: "I’m Abdulmalik Almasud, a software developer in Riyadh. I help teams evaluate AI solutions and build applications for ordering, publishing and customer support.",
+  intro: "I’m a software developer working in AI and enterprise systems. I help teams decide where AI could be useful and which tools fit their needs. I design and build the software myself and manage the rollout.",
   location: "Riyadh, Saudi Arabia",
   nav: {
     products: "Projects",
@@ -70,7 +70,7 @@ export const en: Content = {
       scope: "Moeen.ai hasn’t launched publicly. Ticketing and bookings are built but switched off.",
     },
     electronex: {
-      status: "2024",
+      status: "Earlier project · 2024",
       summary: "A marketplace for new and used electronics with seller accounts, product listings and ratings.",
       work: [
         "I developed the marketplace with React and TypeScript on the front end and ASP.NET Core and PostgreSQL on the back end. I deployed the web interface on Vercel and the back end on Azure.",
@@ -84,10 +84,10 @@ export const en: Content = {
       role: "SAP FI/CO & Oracle Support",
       period: "Jan 2025 – Present",
       work: [
-        "I was selected to coordinate and develop our department’s AI initiatives. I identify use cases with colleagues, compare potential solutions and follow up on implementation plans.",
+        "I was selected to coordinate and develop our department’s AI initiatives. I work with colleagues to identify use cases, compare possible solutions and plan how we could implement them.",
         "I proposed an AI assistant inside the ERP interface and assessed the requirements and integration options. I also proposed using AI to track system changes and support requests.",
         "In a separate project, I built an integration between the ERP system and a support platform and coordinated testing and rollout to production.",
-        "I troubleshoot SAP and Oracle transaction and access issues independently, escalating complex cases when needed. I manage about seven new change requests each month alongside the backlog, from gathering requirements to coordinating with vendors and users on acceptance testing.",
+        "I troubleshoot SAP and Oracle transaction and access issues independently. I also manage about seven new change requests each month alongside the backlog. I gather requirements, coordinate with vendors and run user acceptance testing (UAT).",
       ],
     },
     pioneers: {
@@ -113,7 +113,7 @@ export const en: Content = {
     },
   },
   skills: [
-    { title: "Applied AI", body: "I assess use cases, integrate language models and build AI agents with tools like SAP Joule Studio. I prototype multi-agent workflows and am familiar with LLM fine-tuning methods." },
+    { title: "Applied AI", body: "I assess use cases and integrate language models into applications. I’m certified in agent development with SAP Joule Studio, prototype multi-agent workflows and have a working knowledge of LLM fine-tuning methods." },
     { title: "Software engineering", body: "I build web applications and REST APIs with TypeScript, Next.js, React, Node.js, C# and ASP.NET Core. I also work with Python, SQL, PostgreSQL and MongoDB." },
     { title: "Business analysis & delivery", body: "I work with users to define requirements, compare solutions and plan delivery. My background in SAP S/4HANA FI/CO and Oracle ERP helps me coordinate changes and acceptance testing with vendors and stakeholders." },
   ],
