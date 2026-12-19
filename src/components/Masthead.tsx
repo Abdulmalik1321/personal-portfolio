@@ -49,7 +49,8 @@ export function Masthead({ lang, name, nav, skip, menu, cv }: Props) {
     }}>
       <a className="skip" href="#main">{skip}</a>
       <div className="shell bar">
-        <a className="signature" href="#cover" aria-label={name} onClick={() => setOpen(false)}>Abdulmalik</a>
+        <a className="signature" href="#cover" lang="en" aria-label={lang === "ar" ? `Abdulmalik – ${name}` : name}
+          onClick={() => setOpen(false)}>Abdulmalik</a>
         <div className="actions">
           <a className="language" href={lang === "en" ? "/ar" : "/"} lang={other} hrefLang={other}
             onClick={event => {

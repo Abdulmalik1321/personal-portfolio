@@ -12,6 +12,7 @@ const skillIcons = [BrainCircuit, CodeXml, BriefcaseBusiness];
 export function Portfolio({ lang }: { lang: Lang }) {
   const t = content[lang];
   const { name, nav, skip, menu, cv } = t;
+  const [ai, engineering] = t.headline.split(" | ");
   return (
     <>
       <Masthead {...{ lang, name, nav, skip, menu, cv }} />
@@ -20,7 +21,7 @@ export function Portfolio({ lang }: { lang: Lang }) {
           <div>
             <p className="location"><MapPin size={17} aria-hidden />{t.location}</p>
             <h1 id="name">{name}</h1>
-            <p className="headline">{t.headline}</p>
+            <p className="headline">{ai}<span> | </span><span>{engineering}</span></p>
             <p className="intro">{t.intro}</p>
             <div className="hero-actions">
               <a href="#contact" className="button primary">{t.contact}<ArrowUpRight aria-hidden size={19} /></a>

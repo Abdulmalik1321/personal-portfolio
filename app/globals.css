@@ -93,7 +93,7 @@ nav a { padding-block: .6rem; }
 }
 .location { min-height: 0; gap: .35rem; font-size: .95rem; font-weight: 500; }
 .location svg { color: var(--blue); }
-h1 { font-size: clamp(3rem, 5.35vw, 4.55rem); margin-block: 1.2rem .4rem; line-height: 1.05; }
+h1 { font-size: clamp(3rem, 5.25vw, 4.35rem); margin-block: 1.2rem .4rem; line-height: 1.05; }
 .headline {
   color: var(--blue);
   font-weight: 600;
@@ -102,6 +102,7 @@ h1 { font-size: clamp(3rem, 5.35vw, 4.55rem); margin-block: 1.2rem .4rem; line-h
   text-wrap: balance;
 }
 .headline:lang(en) { letter-spacing: -.027em; }
+.headline span { line-height: inherit; }
 .intro { margin-block: 1.25rem 1.8rem; font-size: 1.13rem; max-width: 31rem; }
 .hero-actions { gap: .3rem; }
 .hero-actions a { min-width: 44px; }
@@ -110,7 +111,7 @@ h1 { font-size: clamp(3rem, 5.35vw, 4.55rem); margin-block: 1.2rem .4rem; line-h
 
 .block { border-top: 1px solid var(--rule); padding-block: 4.5rem; }
 #products { padding-top: 3.1rem; }
-.block h2 { margin-bottom: 2rem; }
+.block > h2 { margin-bottom: 2rem; }
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 2rem; }
 .project { position: relative; display: flex; flex-direction: column; }
 .project-heading {
@@ -145,12 +146,19 @@ dialog {
   border: 0;
 }
 dialog::backdrop { background: rgba(16, 28, 52, .48); }
-.dialog-content { padding: clamp(1.4rem, 4vw, 3rem); }
-.close {
+.dialog-content { padding: 0 clamp(1.4rem, 4vw, 3rem) 2rem; }
+.dialog-bar {
   position: sticky;
-  top: .75rem;
-  float: inline-end;
-  margin: -.6rem -.45rem 0 .3rem;
+  top: 0;
+  background: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem .75rem;
+}
+.close {
+  flex-shrink: 0;
   display: grid;
   place-items: center;
   background: white;
@@ -159,7 +167,7 @@ dialog::backdrop { background: rgba(16, 28, 52, .48); }
   width: 44px;
   height: 44px;
 }
-.dialog-content h2 { margin-block: 1.3rem .4rem; }
+.dialog-content h2 { margin-block: .5rem .8rem; }
 .dialog-content p + p { margin-top: 1rem; }
 figure {
   text-align: center;
@@ -257,7 +265,7 @@ footer { justify-content: space-between; padding-block: 1.5rem; font-size: .95re
   .skyline { width: min(100%, 455px); margin: 1.25rem auto 0; }
   .block, #contact { padding-block: 2.8rem; }
   #products { padding-top: 2.1rem; }
-  .block h2 { margin-bottom: 1.5rem; }
+  .block > h2 { margin-bottom: 1.5rem; }
   .project-heading { margin-top: 1.1rem; }
   .projects { row-gap: 2rem; }
   .timeline article { padding-inline-start: 1.35rem; }
@@ -269,6 +277,10 @@ footer { justify-content: space-between; padding-block: 1.5rem; font-size: .95re
 @media (max-width: 580px) {
   .actions .cv { display: none; }
   nav .cv { display: flex; }
+}
+@media (max-width: 565px), (min-width: 761px) and (max-width: 900px) {
+  .headline span:first-child { display: none; }
+  .headline span:last-child { display: block; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }

@@ -13,7 +13,7 @@ const locale = { en: "en_US", ar: "ar_SA" };
 export function metadataFor(lang: Lang): Metadata {
   const { name, headline, description } = content[lang];
   const title = `${name} | ${headline}`;
-  const images = [{ url: `/share-${lang}.jpg`, width: 1200, height: 630, alt: title }];
+  const images = [{ url: `${contactLinks.site}/share-${lang}.jpg`, width: 1200, height: 630, alt: title }];
   return {
     metadataBase: new URL(contactLinks.site),
     title,

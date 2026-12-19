@@ -17,8 +17,7 @@ export function Project({ id, lang }: { id: ProjectId; lang: Lang }) {
       </div>
       <p>{project.summary}</p>
       <p className="stack"><bdi dir="ltr">{stack.join("  ·  ")}</bdi></p>
-      <ProjectDialog id={id} name={name} label={t.details} close={t.close}>
-        <p className="period">{project.status}</p>
+      <ProjectDialog id={id} name={name} status={project.status} label={t.details} close={t.close}>
         <h2 id={`dialog-${id}`} lang="en">{name}</h2>
         {project.work.map(item => <p key={item}>{item}</p>)}
         <figure>
