@@ -24,21 +24,6 @@ export const en: Content = {
   diagram: "How it works",
   layers: ["Users", "Application", "Data & services"],
   visit: "Visit website",
-  mentionsTitle: "Also worth mentioning",
-  mentions: {
-    "Huda-Al-Quran": {
-      name: "Huda Al Quran",
-      description: "A React Native Quran reader with surah search and a bookmark to pick up where you left off.",
-    },
-    "ERP-Frontend": {
-      name: "ERP dashboard",
-      description: "A React and TypeScript prototype for comparing income and expenses and reviewing invoices.",
-    },
-    "c-sharp-inventory_management": {
-      name: "Inventory manager",
-      description: "A C# console app that checks storage capacity and groups stock by arrival date.",
-    },
-  },
   projects: {
     shihab: {
       status: "Client pilot",
